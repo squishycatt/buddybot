@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BuddyBot — Minecraft</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header><div class="avatar">B</div><div><h1>BuddyBot</h1><p>Отдельный игрок для Minecraft Java 1.20.1</p></div><span id="status" class="status">Не подключён</span></header>
+    <section class="card">
+      <h2>Подключение</h2>
+      <div class="grid"><label>Адрес сервера<input id="host" placeholder="например, localhost"></label><label>Порт<input id="port" type="number" value="25565"></label><label class="wide">Microsoft аккаунт бота<input id="username" placeholder="почта Microsoft или имя аккаунта"></label></div>
+      <p class="hint">Вход выполняется через Microsoft Device Code. Боту нужна отдельная лицензированная Java-учётная запись.</p>
+      <div class="row"><button id="connect" class="primary">Подключить бота</button><button id="disconnect" class="muted">Отключить</button></div>
+    </section>
+    <section class="card"><h2>Действия</h2>
+      <div class="row"><button data-action="follow" class="primary">Следуй за ближайшим</button><input id="target" placeholder="или имя игрока"><button data-action="follow">Следуй за именем</button></div>
+      <div class="row"><input id="x" type="number" placeholder="X"><input id="y" type="number" placeholder="Y"><input id="z" type="number" placeholder="Z"><button id="goto">Идти к координатам</button></div>
+      <div class="row"><button data-action="jump">Прыжок</button><button data-action="look">Осмотреться</button><button data-action="stop" class="danger">Стоп</button></div>
+    </section>
+    <section class="card"><h2>Игровой чат</h2><form id="chatForm" class="row"><input id="chat" class="grow" placeholder="Сообщение в Minecraft"><button class="primary">Отправить</button></form></section>
+    <section class="card"><h2>События</h2><div id="log" class="log" aria-live="polite"></div></section>
+    <footer>Пульт доступен только на этом компьютере: localhost:3000</footer>
+  </main><script src="/socket.io/socket.io.js"></script><script src="app.js"></script>
+</body></html>

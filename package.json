@@ -1,0 +1,15 @@
+{
+  "name": "buddybot-minecraft-1.20.1",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A local browser controller for a separate Minecraft Java bot player",
+  "main": "src/server.js",
+  "scripts": { "start": "node src/server.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mineflayer": "^4.28.0",
+    "mineflayer-pathfinder": "^2.4.5",
+    "socket.io": "^4.8.1"
+  }
+}
