@@ -17,7 +17,7 @@
 **Requirements:** Node.js 20 or newer, a separate licensed Minecraft Java account, and a server reachable from the computer running BuddyBot.
 
 ```sh
-git clone https://github.com/YOUR_NAME/buddybot.git
+git clone https://github.com/squishycatt/buddybot.git
 cd buddybot
 npm ci
 npm start
